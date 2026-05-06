@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Bước 3 - Xác nhận thông tin</title>
+</head>
+<body>
+
+<h2>Bước 3: Xác nhận thông tin</h2>
+
+<h3>Thông tin cá nhân</h3>
+<p>Họ và tên: <span th:text="${sellerForm.fullName}"></span></p>
+<p>Email: <span th:text="${sellerForm.email}"></span></p>
+<p>Số điện thoại: <span th:text="${sellerForm.phone}"></span></p>
+<p>Số CCCD: <span th:text="${sellerForm.idCard}"></span></p>
+<p>Địa chỉ: <span th:text="${sellerForm.address}"></span></p>
+
+<h3>Thông tin gian hàng</h3>
+<p>Tên gian hàng: <span th:text="${sellerForm.shopName}"></span></p>
+<p>Ngành hàng: <span th:text="${sellerForm.shopCategory}"></span></p>
+<p>Địa chỉ gian hàng: <span th:text="${sellerForm.shopAddress}"></span></p>
+<p>Mã số thuế: <span th:text="${sellerForm.taxCode}"></span></p>
+<p>Số tài khoản ngân hàng: <span th:text="${sellerForm.bankAccount}"></span></p>
+
+<form th:action="@{/seller/step3}" method="post">
+    <a th:href="@{/seller/step1}">Quay lại sửa</a>
+    <button type="submit">Hoàn tất đăng ký</button>
+</form>
+
+</body>
+</html>

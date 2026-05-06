@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Bước 2 - Thông tin gian hàng</title>
+</head>
+<body>
+
+<h2>Bước 2: Thông tin gian hàng</h2>
+<form th:action="@{/seller/step2}" th:object="${sellerForm}" method="post">
+
+    <label>Tên gian hàng:</label><br/>
+    <input type="text" th:field="*{shopName}"/><br/><br/>
+
+    <label>Ngành hàng:</label><br/>
+    <input type="text" th:field="*{shopCategory}"/><br/><br/>
+
+    <label>Địa chỉ gian hàng:</label><br/>
+    <input type="text" th:field="*{shopAddress}"/><br/><br/>
+
+    <label>Mã số thuế:</label><br/>
+    <input type="text" th:field="*{taxCode}"/><br/><br/>
+
+    <label>Số tài khoản ngân hàng:</label><br/>
+    <input type="text" th:field="*{bankAccount}"/><br/><br/>
+
+    <a th:href="@{/seller/step1}">Quay lại</a>
+    <button type="submit">Tiếp</button>
+</form>
+
+</body>
+</html>

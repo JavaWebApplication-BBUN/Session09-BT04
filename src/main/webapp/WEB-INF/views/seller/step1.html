@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Bước 1 - Thông tin cá nhân</title>
+</head>
+<body>
+
+<h2>Bước 1: Thông tin cá nhân</h2>
+<form th:action="@{/seller/step1}" th:object="${sellerForm}" method="post">
+
+    <label>Họ và tên:</label><br/>
+    <input type="text" th:field="*{fullName}"/><br/><br/>
+
+    <label>Email:</label><br/>
+    <input type="email" th:field="*{email}"/><br/><br/>
+
+    <label>Số điện thoại:</label><br/>
+    <input type="text" th:field="*{phone}"/><br/><br/>
+
+    <label>Số CCCD:</label><br/>
+    <input type="text" th:field="*{idCard}"/><br/><br/>
+
+    <label>Địa chỉ:</label><br/>
+    <input type="text" th:field="*{address}"/><br/><br/>
+
+    <button type="submit">Tiếp</button>
+</form>
+
+</body>
+</html>
